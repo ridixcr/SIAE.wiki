@@ -1,29 +1,16 @@
 #SIAE
+##Arquitectura
 ###SIAE.Presentation
-    SAS
-    -com.soseit.siae.presentacion.Controller
+    
 ###SIAE.Service
-    SAS
-    -com.soseit.siae.sas.service.Imp
-    -com.soseit.siae.sas.service
+    
 ###SIAE.Dao
-    SAS
-    -com.soseit.siae.sas.dao.Imp
-    -com.soseit.siae.sas.dao
+    
 ###SIAE.Domain
-    SAS
-    -com.soseit.siae.sas.hbm
-    -com.soseit.siae.sas.Entity
+    
 ###SIAE.Model
-    SAS
-    -com.soseit.siae.sas.model
+    
 ###SIAE.Helper
-    SAS
-    -com.soseit.siae.sas.Util
-    -com.soseit.siae.sas.common
+   
 ###SIAE.WS
-    SAS
-    -com.soseit.siae.sas.ws.endpoint
-    -com.soseit.siae.sas.ws.client
-    -com-soseit.siae.sas.ws.rest
-
+    
